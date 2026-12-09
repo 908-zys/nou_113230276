@@ -1,20 +1,2477 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-Hant" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>鄭祐詩</title>
+    <title>IU 李知恩｜I &amp; You 作品全紀錄與 UAENA 應援特輯</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      // 配置全站字體為微軟正黑體，並建立丁香紫、奶油白與應援螢光黃色彩系統
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              lilac: {
+                50: "#F8F5FC",
+                100: "#EFE8F9",
+                200: "#DFD1F3",
+                300: "#C6AEE9",
+                400: "#A985DC",
+                500: "#8F64CE",
+                600: "#7649B5",
+                700: "#5B3496",
+                800: "#462B6E",
+                900: "#2D2438",
+              },
+              cream: {
+                50: "#FDFCFA",
+                100: "#FAF8F5",
+                200: "#F2EDE4",
+              },
+              uaena: {
+                yellow: "#E6F527",
+                gold: "#D4E600",
+                dark: "#3D4400",
+              },
+            },
+            fontFamily: {
+              sans: ['"Microsoft JhengHei"', '"微軟正黑體"', "sans-serif"],
+              serif: [
+                '"Microsoft JhengHei"',
+                '"微軟正黑體"',
+                '"Playfair Display"',
+                "sans-serif",
+              ],
+              display: [
+                '"Playfair Display"',
+                '"Microsoft JhengHei"',
+                '"微軟正黑體"',
+                "sans-serif",
+              ],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      * {
+        font-family: "Microsoft JhengHei", "微軟正黑體", sans-serif;
+      }
+      html {
+        scroll-behavior: smooth;
+        font-family: "Microsoft JhengHei", "微軟正黑體", sans-serif;
+      }
+      body {
+        background-color: #faf8f5;
+        color: #2d2438;
+        overflow-x: hidden;
+        font-family: "Microsoft JhengHei", "微軟正黑體", sans-serif;
+      }
+      /* 自訂捲軸樣式 */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #faf8f5;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #c6aee9;
+        border-radius: 9999px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #8f64ce;
+      }
+      @keyframes floatSlow {
+        0%,
+        100% {
+          transform: translateY(0px) rotate(0deg);
+        }
+        50% {
+          transform: translateY(-10px) rotate(3deg);
+        }
+      }
+      @keyframes discSpin {
+        from {
+          transform: rotate(0deg);
+        }
+        to {
+          transform: rotate(360deg);
+        }
+      }
+      .animate-float {
+        animation: floatSlow 6s ease-in-out infinite;
+      }
+      .disc-spinning {
+        animation: discSpin 9s linear infinite;
+      }
+      .glass-card {
+        background: rgba(255, 255, 255, 0.78);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+      }
+    </style>
   </head>
-  <body>
-    <h1>我的學號是113230276</h1>
-    <h2>我的學號是113230276</h2>
-    <h3>我的名字是鄭祐詩</h3>
-    <h4>我的名字是鄭祐詩</h4>
-    <a href="http://www.google.com">google 搜尋</a>
-    <br />
-
-    <a href="http://www.google" target="_blank" rel="noopener noreferrer"
-      >Google</a
+  <body
+    class="font-sans antialiased selection:bg-lilac-200 selection:text-lilac-900"
+  >
+    <!-- 頂部導覽列（iu_uaena.html 風格） -->
+    <header
+      id="top"
+      class="sticky top-0 z-40 glass-card border-b border-lilac-200/70 transition-all"
     >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16 sm:h-20">
+          <!-- 品牌標誌 -->
+          <a href="#hero" class="flex items-center gap-3 group">
+            <div
+              class="w-10 h-10 rounded-2xl bg-gradient-to-br from-lilac-500 to-lilac-800 flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform"
+            >
+              <span class="font-display font-bold text-lg tracking-wider"
+                >IU</span
+              >
+            </div>
+            <div>
+              <span
+                class="font-serif font-bold text-lg sm:text-xl text-lilac-900 tracking-wide block leading-none"
+                >李知恩 이지은</span
+              >
+              <span
+                class="text-[11px] text-lilac-600 font-medium tracking-widest uppercase"
+                >I &amp; You • UAENA Archive</span
+              >
+            </div>
+          </a>
+
+          <!-- 桌面版導覽選單 -->
+          <nav class="hidden md:flex items-center space-x-1 lg:space-x-2">
+            <a
+              href="#profile"
+              class="px-3 py-2 rounded-xl text-sm font-medium text-lilac-900 hover:bg-lilac-100 hover:text-lilac-600 transition-colors"
+              >認識李知恩</a
+            >
+            <a
+              href="#discography"
+              class="px-3 py-2 rounded-xl text-sm font-medium text-lilac-900 hover:bg-lilac-100 hover:text-lilac-600 transition-colors"
+              >音樂作品全紀錄</a
+            >
+            <a
+              href="#filmography"
+              class="px-3 py-2 rounded-xl text-sm font-medium text-lilac-900 hover:bg-lilac-100 hover:text-lilac-600 transition-colors"
+              >戲劇與電影作品</a
+            >
+            <a
+              href="#awards"
+              class="px-3 py-2 rounded-xl text-sm font-medium text-lilac-900 hover:bg-lilac-100 hover:text-lilac-600 transition-colors"
+              >榮耀與巡演</a
+            >
+            <a
+              href="#uaena-zone"
+              class="ml-2 px-4 py-2 rounded-full text-sm font-bold bg-uaena-yellow text-lilac-900 hover:bg-uaena-gold shadow-sm transition-all"
+              >UAENA 互動專區</a
+            >
+          </nav>
+
+          <!-- 手機版選單按鈕 -->
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            aria-label="開啟選單"
+            class="md:hidden p-2.5 rounded-xl text-lilac-900 hover:bg-lilac-100 focus:outline-none"
+          >
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- 手機版下拉選單 -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden bg-cream-50 border-b border-lilac-200 px-4 pt-2 pb-4 space-y-1 shadow-lg"
+      >
+        <a
+          href="#profile"
+          class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-lilac-900 hover:bg-lilac-100"
+          >認識李知恩（Profile &amp; Career）</a
+        >
+        <a
+          href="#discography"
+          class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-lilac-900 hover:bg-lilac-100"
+          >音樂作品全紀錄（Discography）</a
+        >
+        <a
+          href="#filmography"
+          class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-lilac-900 hover:bg-lilac-100"
+          >戲劇與電影作品（Filmography）</a
+        >
+        <a
+          href="#awards"
+          class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-lilac-900 hover:bg-lilac-100"
+          >榮耀殿堂與巡演足跡（Awards）</a
+        >
+        <a
+          href="#uaena-zone"
+          class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-bold bg-uaena-yellow/70 text-lilac-900"
+          >UAENA 互動專區（UAENA Zone）</a
+        >
+      </div>
+    </header>
+
+    <!-- 光碟音樂播放器（優先播放本機 MP3，若環境無法載入則自動切換內建旋律備援） -->
+    <audio id="disc-audio-player" preload="metadata"></audio>
+
+    <!-- Hero 橫幅（iu_uaena.html 畫面 + 點選光碟播放音樂） -->
+    <section
+      id="hero"
+      class="relative overflow-hidden pt-10 pb-16 sm:pt-16 sm:pb-24 bg-gradient-to-b from-lilac-100/80 via-cream-100 to-cream-100"
+    >
+      <!-- 丁香紫與螢光黃柔光光暈 -->
+      <div
+        class="absolute -top-24 -right-24 w-96 h-96 bg-lilac-300/30 rounded-full blur-3xl pointer-events-none"
+      ></div>
+      <div
+        class="absolute top-40 -left-20 w-72 h-72 bg-uaena-yellow/25 rounded-full blur-3xl pointer-events-none"
+      ></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div
+          class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center"
+        >
+          <!-- 左側主標與導覽按鈕 -->
+          <div class="lg:col-span-7 text-center lg:text-left">
+            <div
+              class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-lilac-200 shadow-sm mb-6"
+            >
+              <span
+                class="w-2.5 h-2.5 rounded-full bg-uaena-gold animate-pulse"
+              ></span>
+              <span
+                class="text-xs sm:text-sm font-semibold tracking-wider text-lilac-800"
+                >SINCE 2008.09.18 • I &amp; YOU BECOME ONE</span
+              >
+            </div>
+
+            <h1
+              class="font-serif text-4xl sm:text-5xl lg:text-4xl font-black text-lilac-900 leading-tight mb-5"
+            >
+              以音樂寫詩，用真心與你同行的
+              <span
+                class="text-transparent bg-clip-text bg-gradient-to-r from-lilac-600 to-lilac-400"
+                >李知恩 IU</span
+              >
+            </h1>
+
+            <p
+              class="text-base sm:text-lg text-lilac-900/80 leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-8"
+            >
+              從 15
+              歲抱著吉他的少女，到橫掃韓國樂壇的全能創作天后與百想級實力派演員。這裡收藏了知恩每一首觸動心弦的旋律、每一個深刻靈魂的角色，以及屬於
+              <strong
+                class="text-lilac-800 underline decoration-uaena-gold decoration-4 underline-offset-4"
+                >UAENA（유애나）</strong
+              >的共同記憶。
+            </p>
+
+            <div
+              class="flex flex-wrap items-center justify-center lg:justify-start gap-4"
+            >
+              <a
+                href="#discography"
+                class="px-7 py-3.5 rounded-full bg-lilac-800 text-white font-semibold shadow-lg shadow-lilac-800/20 hover:bg-lilac-600 hover:-translate-y-0.5 transition-all"
+              >
+                探索音樂全紀錄
+              </a>
+              <a
+                href="#uaena-zone"
+                class="px-7 py-3.5 rounded-full bg-uaena-yellow text-lilac-900 font-bold border border-uaena-gold/50 shadow-md hover:bg-uaena-gold hover:-translate-y-0.5 transition-all"
+              >
+                前往 UAENA 互動專區
+              </a>
+            </div>
+          </div>
+
+          <!-- 右側典藏卡片（點選光碟即可播放／暫停音樂） -->
+          <div class="lg:col-span-5 flex justify-center">
+            <div class="relative w-full max-w-md">
+              <!-- 左上浮動徽章 -->
+              <div
+                class="animate-float absolute -top-4 -left-3 sm:-left-6 z-20 bg-white/95 backdrop-blur px-4 py-2.5 rounded-2xl shadow-lg border border-lilac-200 flex items-center gap-2.5"
+              >
+                <span class="text-xl">🎤</span>
+                <div>
+                  <p class="text-[11px] text-lilac-500 font-bold uppercase">
+                    Singer-Songwriter
+                  </p>
+                  <p class="text-xs font-bold text-lilac-900">
+                    韓流音源女王 • 全能製作人
+                  </p>
+                </div>
+              </div>
+
+              <!-- 主卡片與可點選播放的光碟 -->
+              <div
+                class="rounded-3xl bg-gradient-to-br from-lilac-800 via-lilac-600 to-lilac-400 p-6 sm:p-8 text-white shadow-2xl relative overflow-hidden"
+              >
+                <div class="flex flex-col items-center mb-5">
+                  <button
+                    id="disc-yt-btn"
+                    type="button"
+                    onclick="toggleYtMusic()"
+                    aria-pressed="false"
+                    aria-label="點選光碟播放或暫停音樂"
+                    title="點選光碟播放／暫停音樂"
+                    class="group relative w-48 h-48 rounded-full focus:outline-none focus:ring-4 focus:ring-uaena-yellow/70 transition-transform duration-300 hover:scale-105 active:scale-95 drop-shadow-xl"
+                  >
+                    <svg
+                      id="vinyl-disc-svg"
+                      class="w-48 h-48 transition-transform"
+                      viewBox="0 0 200 200"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <circle
+                        cx="100"
+                        cy="100"
+                        r="96"
+                        fill="#2D2438"
+                        stroke="#DFD1F3"
+                        stroke-width="2"
+                      />
+                      <circle
+                        cx="100"
+                        cy="100"
+                        r="76"
+                        stroke="#FFFFFF"
+                        stroke-opacity="0.14"
+                        stroke-width="1.5"
+                      />
+                      <circle
+                        cx="100"
+                        cy="100"
+                        r="58"
+                        stroke="#FFFFFF"
+                        stroke-opacity="0.14"
+                        stroke-width="1.5"
+                      />
+                      <circle cx="100" cy="100" r="38" fill="#E6F527" />
+                      <circle cx="100" cy="100" r="12" fill="#2D2438" />
+                      <text
+                        x="100"
+                        y="81"
+                        text-anchor="middle"
+                        fill="#2D2438"
+                        font-size="8.5"
+                        font-weight="bold"
+                        font-family="serif"
+                      >
+                        LILAC • PALETTE
+                      </text>
+                      <text
+                        id="disc-center-label"
+                        x="100"
+                        y="126"
+                        text-anchor="middle"
+                        fill="#2D2438"
+                        font-size="8.5"
+                        font-weight="bold"
+                        font-family="sans-serif"
+                      >
+                        ▶ PLAY
+                      </text>
+                    </svg>
+
+                    <!-- 光碟播放狀態提示膠囊 -->
+                    <span
+                      id="disc-status-pill"
+                      class="absolute -bottom-2 left-1/2 -translate-x-1/2 whitespace-nowrap px-3 py-1 rounded-full bg-white/95 text-lilac-900 text-[11px] font-extrabold shadow-md border border-lilac-200 flex items-center gap-1"
+                    >
+                      <span id="disc-status-icon">💿</span>
+                      <span id="disc-status-text">點選光碟播放音樂</span>
+                    </span>
+                  </button>
+
+                  <!-- 目前播放的音樂說明 -->
+                  <div
+                    id="now-playing-box"
+                    class="mt-5 w-full rounded-2xl bg-black/20 border border-white/15 px-4 py-3 text-left text-xs space-y-1"
+                  >
+                    <div class="flex items-center justify-between gap-2">
+                      <span class="font-bold text-uaena-yellow"
+                        >♪ 目前播放音樂說明</span
+                      >
+                      <span
+                        id="now-playing-badge"
+                        class="px-2 py-0.5 rounded-full bg-white/15 text-[10px] font-bold text-lilac-100"
+                        >待命</span
+                      >
+                    </div>
+                    <p
+                      id="now-playing-title"
+                      class="font-bold text-white text-sm"
+                    >
+                      IU - Dear my crazy soulmate
+                    </p>
+                    <p
+                      id="now-playing-desc"
+                      class="text-lilac-100/90 leading-relaxed"
+                    >
+                      點選上方光碟即可播放／暫停；優先播放本機音檔，若無法讀取則自動改播內建柔和旋律。
+                    </p>
+                    <a
+                      href="https://music.youtube.com/watch?v=IHIt9S2DWcQ"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-block pt-0.5 text-[11px] underline text-uaena-yellow font-bold hover:text-white transition-colors"
+                    >
+                      前往 YouTube Music 開啟原曲 ↗
+                    </a>
+                  </div>
+                </div>
+
+                <div class="text-center space-y-2 pt-1">
+                  <p class="font-display italic text-lilac-100 text-lg">
+                    “I &amp; You, becoming one through music.”
+                  </p>
+                  <h2
+                    class="font-semibold text-2xl font-bold tracking-wide"
+                  ></h2>
+                  <p class="text-xs text-lilac-100/90 leading-relaxed pt-1">
+                    1993.05.16 ｜ 韓國首爾特別市 ｜ EDAM Entertainment
+                  </p>
+                </div>
+
+                <div
+                  class="mt-6 pt-5 border-t border-white/20 grid grid-cols-3 gap-2 text-center"
+                >
+                  <div>
+                    <span
+                      class="block font-semibold text-xl font-bold text-uaena-yellow"
+                      >18+</span
+                    >
+                    <span class="text-[11px] text-lilac-100">出道週年</span>
+                  </div>
+                  <div>
+                    <span
+                      class="block font-semibold text-xl font-bold text-uaena-yellow"
+                      >30+</span
+                    >
+                    <span class="text-[11px] text-lilac-100">PAK 音源紀錄</span>
+                  </div>
+                  <div>
+                    <span
+                      class="block font-semibold text-xl font-bold text-uaena-yellow"
+                      >UAENA</span
+                    >
+                    <span class="text-[11px] text-lilac-100">永遠的應援色</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 右下浮動徽章 -->
+              <div
+                class="absolute -bottom-4 -right-2 sm:-right-5 z-20 bg-uaena-yellow px-4 py-2.5 rounded-2xl shadow-lg border border-uaena-gold flex items-center gap-2"
+              >
+                <span class="text-lg">💜</span>
+                <span class="text-xs font-bold text-lilac-900"
+                  >유애나 (UAENA) 專屬典藏館</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 1: 認識李知恩（iu_uaena.html 畫面與結構 + 2026 時間軸） -->
+    <!-- ===================================================================== -->
+    <section
+      id="profile"
+      class="py-10 sm:py-14 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
+    >
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span
+          class="text-xs font-bold tracking-widest uppercase text-lilac-600 bg-lilac-100 px-3.5 py-1 rounded-full"
+          >01 • PROFILE &amp; CAREER</span
+        >
+        <h2
+          class="font-serif text-3xl sm:text-4xl font-bold text-lilac-900 mt-3 mb-4"
+        >
+          認識李知恩
+        </h2>
+        <p class="text-lilac-900/75 text-sm sm:text-base">
+          藝名「IU」由「I（我）」與「You（你）」組成，象徵著「你與我透過音樂成為一體」。
+        </p>
+      </div>
+
+      <!-- 個人寫真 + 基本檔案 + 語錄與公益（iu_uaena.html 3 欄配置，無畫面更換照片按鈕） -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-16 items-stretch">
+        <!-- 左 4 欄：個人形象寫真 -->
+        <div
+          class="lg:col-span-4 bg-white rounded-3xl p-4 sm:p-5 shadow-sm border border-lilac-200/80 flex flex-col justify-between"
+        >
+          <div
+            class="relative rounded-2xl overflow-hidden bg-gradient-to-br from-lilac-200 via-lilac-100 to-cream-200 aspect-[3/4] group shadow-inner"
+          >
+            <img
+              id="iu-profile-photo"
+              src="iu個人介紹.webp"
+              alt="李知恩 IU 個人介紹寫真（2024 IU World Tour Concert）"
+              onerror="
+                this.onerror = null;
+                this.src =
+                  'https://placehold.co/600x800/163A28/E6F527?text=IU+%EC%9D%B4%EC%A7%80%EA%B8%88%0A2024+IU+World+Tour+Concert';
+              "
+              class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-black/15 pointer-events-none"
+            ></div>
+            <div
+              class="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between gap-2 pointer-events-none"
+            >
+              <span
+                class="px-3 py-1 rounded-full bg-uaena-yellow text-lilac-900 text-xs font-bold shadow"
+              >
+                ✨ RECENT PORTRAIT
+              </span>
+            </div>
+            <div
+              class="absolute bottom-4 left-4 right-4 text-white pointer-events-none"
+            >
+              <p class="text-xs text-uaena-yellow font-bold tracking-wider">
+                EDAM ENTERTAINMENT • 이지금
+              </p>
+              <p class="text-base font-bold mt-0.5"></p>
+              <p class="text-[11px] text-lilac-100/90 mt-1">2026</p>
+            </div>
+          </div>
+          <div
+            class="mt-4 pt-3 border-t border-cream-200 flex items-center justify-between text-xs text-lilac-800 px-1"
+          >
+            <span class="font-bold">📸 @dlwlrma • 이지금</span>
+            <span
+              class="px-2.5 py-0.5 rounded-full bg-lilac-100 text-lilac-800 font-semibold"
+              >I &amp; You</span
+            >
+          </div>
+        </div>
+
+        <!-- 中 4 欄：基本檔案與應援象徵 -->
+        <div
+          class="lg:col-span-4 bg-white rounded-3xl p-6 sm:p-7 shadow-sm border border-lilac-200/80 flex flex-col justify-between"
+        >
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <h3 class="font-serif text-xl font-bold text-lilac-900">
+                基本檔案與應援象徵
+              </h3>
+              <span
+                class="px-3 py-1 rounded-full text-xs font-bold bg-lilac-100 text-lilac-800"
+                >Solo Artist</span
+              >
+            </div>
+
+            <dl class="space-y-3.5 text-sm">
+              <div class="flex justify-between py-2 border-b border-cream-200">
+                <dt class="text-lilac-900/60 font-medium">本名 / 韓文</dt>
+                <dd class="font-bold text-lilac-900 text-right">
+                  李知恩（이지은 / Lee Ji-eun）
+                </dd>
+              </div>
+              <div class="flex justify-between py-2 border-b border-cream-200">
+                <dt class="text-lilac-900/60 font-medium">出道日期</dt>
+                <dd class="font-bold text-lilac-900 text-right">
+                  2008 年 9 月 18 日（《迷兒》）
+                </dd>
+              </div>
+              <div class="flex justify-between py-2 border-b border-cream-200">
+                <dt class="text-lilac-900/60 font-medium">經紀公司</dt>
+                <dd class="font-bold text-lilac-900 text-right">
+                  EDAM Entertainment
+                </dd>
+              </div>
+              <div class="flex justify-between py-2 border-b border-cream-200">
+                <dt class="text-lilac-900/60 font-medium">官方粉絲名</dt>
+                <dd class="font-bold text-lilac-800 text-right">
+                  UAENA（유애나）
+                </dd>
+              </div>
+              <div class="flex justify-between items-center py-2">
+                <dt class="text-lilac-900/60 font-medium">官方應援色</dt>
+                <dd class="flex items-center gap-2 font-bold text-lilac-900">
+                  <span
+                    class="w-4 h-4 rounded-full bg-uaena-yellow border border-lilac-900/20 inline-block"
+                  ></span>
+                  螢光黃（Neon Yellow）
+                </dd>
+              </div>
+            </dl>
+          </div>
+
+          <div
+            class="mt-5 p-4 rounded-2xl bg-lilac-50 border border-lilac-200/70 text-xs text-lilac-900/80 leading-relaxed"
+          >
+            <strong class="text-lilac-800 block mb-1"
+              >💡 UAENA 的字義小百科：</strong
+            >
+            「U」代表英文的
+            You（你），「AE」是漢字「愛」，「NA」則是韓文的「我（나）」，合起來便是「你愛我，我也愛你」。
+          </div>
+        </div>
+
+        <!-- 右 4 欄：溫暖語錄與 IUAENA 公益 -->
+        <div class="lg:col-span-4 flex flex-col justify-between gap-5">
+          <div
+            class="bg-gradient-to-br from-lilac-800 to-lilac-900 text-white rounded-3xl p-6 shadow-md"
+          >
+            <span
+              class="inline-block px-3 py-1 rounded-full bg-white/15 text-uaena-yellow text-xs font-bold mb-3"
+              >✨ 給 UAENA 的溫暖語錄</span
+            >
+            <blockquote
+              class="font-serif text-base sm:text-lg leading-relaxed mb-3"
+            >
+              「在寂寞的時候，希望我的歌聲能成為你們的小小安慰；即使在遙遠的地方，我們也一直看著同一片天空。」
+            </blockquote>
+            <p class="text-xs text-lilac-200">
+              — 演唱會安可談話《Love Poem》時期
+            </p>
+          </div>
+
+          <div
+            class="bg-uaena-yellow/35 rounded-3xl p-6 border border-uaena-gold/50 flex-1 flex flex-col justify-between"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <div class="flex items-center gap-2">
+                  <span class="text-xl">💛</span>
+                  <h4 class="font-serif text-lg font-bold text-lilac-900">
+                    以「IUAENA」傳遞善意
+                  </h4>
+                </div>
+                <span
+                  class="bg-white/90 px-2.5 py-1 rounded-xl text-xs font-bold text-lilac-900 border border-uaena-gold/40"
+                  >#IUAENA</span
+                >
+              </div>
+              <p class="text-xs sm:text-sm text-lilac-900/85 leading-relaxed">
+                每逢出道紀念日、生日與年末，李知恩都會將自己的名字與粉絲名結合，以「IUAENA（아이유애나）」名義捐款支持弱勢兒童、獨居長者與醫療機構，累計捐款超過數十億韓元，成為演藝圈最具代表性的善行典範。
+              </p>
+            </div>
+            <p
+              class="text-xs text-lilac-800 font-bold mt-3 pt-2.5 border-t border-uaena-gold/30"
+            >
+              「因為有 UAENA 的愛，才讓我成為更溫暖的人。」
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 演藝生涯時間軸（2008 — 2026 階段總覽矩陣） -->
+      <div
+        class="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-lilac-200/80 space-y-5"
+      >
+        <div
+          class="flex flex-col sm:flex-row sm:items-center justify-between gap-3"
+        >
+          <div>
+            <h3 class="font-serif text-2xl font-bold text-lilac-900">
+              演藝生涯時間軸（2008 — 2026 階段總覽）
+            </h3>
+            <p class="text-sm text-lilac-900/70 mt-1">
+              同時瀏覽各階段重點，點擊階段標籤或卡片可突顯該時期
+            </p>
+          </div>
+          <span
+            class="px-3.5 py-1.5 rounded-full bg-lilac-100 text-lilac-800 text-xs font-extrabold border border-lilac-200 self-start sm:self-auto"
+            >2008 — 2026 里程碑</span
+          >
+        </div>
+
+        <div id="timeline-buttons" class="flex flex-wrap gap-2"></div>
+        <div
+          id="timeline-cards"
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"
+        ></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 2: 音樂作品全紀錄 -->
+    <!-- ===================================================================== -->
+    <section
+      id="discography"
+      class="py-16 sm:py-24 bg-lilac-50/70 border-y border-lilac-200/60"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <div
+          class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-lilac-200 pb-4"
+        >
+          <div>
+            <span
+              class="text-xs font-bold tracking-widest uppercase text-lilac-600 bg-white px-3.5 py-1 rounded-full border border-lilac-200"
+              >02 • DISCOGRAPHY</span
+            >
+            <h2
+              class="font-serif text-3xl sm:text-4xl font-bold text-lilac-900 mt-3"
+            >
+              音樂作品全紀錄
+            </h2>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button
+              type="button"
+              onclick="renderAlbums('all')"
+              class="album-filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-lilac-800 text-white"
+            >
+              全部作品
+            </button>
+            <button
+              type="button"
+              onclick="renderAlbums('full')"
+              class="album-filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-lilac-900 hover:bg-lilac-100 border border-lilac-200"
+            >
+              正規專輯
+            </button>
+            <button
+              type="button"
+              onclick="renderAlbums('mini')"
+              class="album-filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-lilac-900 hover:bg-lilac-100 border border-lilac-200"
+            >
+              迷你專輯
+            </button>
+            <button
+              type="button"
+              onclick="renderAlbums('remake')"
+              class="album-filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-lilac-900 hover:bg-lilac-100 border border-lilac-200"
+            >
+              花書籤系列
+            </button>
+            <button
+              type="button"
+              onclick="renderAlbums('single')"
+              class="album-filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-lilac-900 hover:bg-lilac-100 border border-lilac-200"
+            >
+              數位單曲
+            </button>
+          </div>
+        </div>
+
+        <div
+          id="albums-grid"
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"
+        ></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 3: 戲劇與電影作品 -->
+    <!-- ===================================================================== -->
+    <section
+      id="filmography"
+      class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8"
+    >
+      <div
+        class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-lilac-200 pb-4"
+      >
+        <div>
+          <span
+            class="text-xs font-bold tracking-widest uppercase text-lilac-600 bg-lilac-100 px-3.5 py-1 rounded-full"
+            >03 • FILMOGRAPHY</span
+          >
+          <h2
+            class="font-serif text-3xl sm:text-4xl font-bold text-lilac-900 mt-3"
+          >
+            戲劇與電影作品
+          </h2>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button
+            type="button"
+            onclick="renderFilmography('all')"
+            class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-lilac-800 text-white"
+          >
+            全部作品
+          </button>
+          <button
+            type="button"
+            onclick="renderFilmography('drama')"
+            class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-lilac-900 border border-lilac-200 hover:bg-lilac-100"
+          >
+            電視劇
+          </button>
+          <button
+            type="button"
+            onclick="renderFilmography('movie')"
+            class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-lilac-900 border border-lilac-200 hover:bg-lilac-100"
+          >
+            電影與短片
+          </button>
+          <button
+            type="button"
+            onclick="renderFilmography('ost')"
+            class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-lilac-900 border border-lilac-200 hover:bg-lilac-100"
+          >
+            經典 OST
+          </button>
+        </div>
+      </div>
+
+      <div
+        id="filmography-grid"
+        class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+      ></div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 4: 榮耀殿堂與巡演足跡 -->
+    <!-- ===================================================================== -->
+    <section
+      id="awards"
+      class="py-16 sm:py-24 bg-lilac-900 text-white relative overflow-hidden"
+    >
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-8"
+      >
+        <div
+          class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-white/15 pb-4"
+        >
+          <div>
+            <span
+              class="text-xs font-bold tracking-widest uppercase text-uaena-yellow bg-white/10 px-3.5 py-1 rounded-full"
+              >04 • AWARDS &amp; CONCERTS</span
+            >
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-3">
+              榮耀殿堂與巡演足跡
+            </h2>
+          </div>
+          <p class="text-xs sm:text-sm text-lilac-200">
+            音樂獎項、影視肯定與大型演唱會紀錄
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <div
+            class="bg-white/10 backdrop-blur rounded-3xl p-6 sm:p-7 border border-white/15 space-y-4"
+          >
+            <h3 class="text-lg font-extrabold text-uaena-yellow">
+              🏆 重要獎項里程碑
+            </h3>
+            <ul class="space-y-3 text-xs sm:text-sm text-lilac-100">
+              <li class="p-3.5 rounded-2xl bg-white/5 border border-white/10">
+                <strong class="text-white"
+                  >Melon Music Awards (MMA) &amp; MAMA：</strong
+                >多次抱回年度專輯、年度歌曲、最佳女歌手與最佳詞曲創作等殊榮。
+              </li>
+              <li class="p-3.5 rounded-2xl bg-white/5 border border-white/10">
+                <strong class="text-white">韓國大眾文化藝術獎：</strong
+                >曾獲國務總理表彰，肯定其在流行音樂與創作領域的影響力。
+              </li>
+              <li class="p-3.5 rounded-2xl bg-white/5 border border-white/10">
+                <strong class="text-white">百想藝術大賞與青龍系列大獎：</strong
+                >以《我的大叔》、《嬰兒轉運站》及《苦盡柑來遇見你》等作品獲得影視肯定。
+              </li>
+            </ul>
+          </div>
+
+          <div
+            class="bg-white/10 backdrop-blur rounded-3xl p-6 sm:p-7 border border-white/15 space-y-4"
+          >
+            <h3 class="text-lg font-extrabold text-uaena-yellow">
+              🎤 傳奇演唱會與世界巡迴
+            </h3>
+            <ul class="space-y-3 text-xs sm:text-sm text-lilac-100">
+              <li class="p-3.5 rounded-2xl bg-white/5 border border-white/10">
+                <strong class="text-white"
+                  >《The Golden Hour : Under the Orange Sun》：</strong
+                >成為首位站上首爾奧林匹克主競技場開唱的韓國女歌手，留下熱氣球與煙火名場面。
+              </li>
+              <li class="p-3.5 rounded-2xl bg-white/5 border border-white/10">
+                <strong class="text-white">《HEREH》世界巡迴演唱會：</strong
+                >走訪多個城市並於台北小巨蛋留下難忘安可，並於 2026
+                年底公布重啟世界巡演的新行程。
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 5: 品牌合作與 UAENA 互動專區 -->
+    <!-- ===================================================================== -->
+    <section
+      id="uaena-zone"
+      class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8"
+    >
+      <div
+        class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-lilac-200 pb-4"
+      >
+        <div>
+          <span
+            class="text-xs font-bold tracking-widest uppercase text-lilac-900 bg-uaena-yellow px-3.5 py-1 rounded-full"
+            >05 • ENDORSEMENTS &amp; UAENA ZONE</span
+          >
+          <h2
+            class="font-serif text-3xl sm:text-4xl font-bold text-lilac-900 mt-3"
+          >
+            品牌合作與 UAENA 互動專區
+          </h2>
+        </div>
+        <p class="text-xs sm:text-sm text-lilac-700">
+          代言合作、人生歌曲投票與 UAENA 互動小遊戲
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div
+          class="bg-white rounded-3xl p-6 border border-lilac-200/80 shadow-sm space-y-3"
+        >
+          <h3 class="text-lg font-extrabold text-lilac-900">
+            ✨ 品牌代言與時尚合作
+          </h3>
+          <p class="text-xs sm:text-sm text-lilac-900/80 leading-relaxed">
+            透過 Gucci 全球品牌大使身分與 New Balance、Estée Lauder
+            雅詩蘭黛、J.ESTINA 等合作，展現典雅、率性與青春活力兼具的視覺風格。
+          </p>
+          <div class="flex flex-wrap gap-2 pt-1">
+            <span
+              class="px-3 py-1 rounded-full bg-lilac-100 text-lilac-900 text-xs font-bold"
+              >Gucci 全球品牌大使</span
+            >
+            <span
+              class="px-3 py-1 rounded-full bg-lilac-100 text-lilac-900 text-xs font-bold"
+              >New Balance</span
+            >
+            <span
+              class="px-3 py-1 rounded-full bg-lilac-100 text-lilac-900 text-xs font-bold"
+              >Estée Lauder</span
+            >
+            <span
+              class="px-3 py-1 rounded-full bg-lilac-100 text-lilac-900 text-xs font-bold"
+              >J.ESTINA</span
+            >
+          </div>
+        </div>
+
+        <div
+          class="bg-white rounded-3xl p-6 border border-lilac-200/80 shadow-sm space-y-3"
+        >
+          <h3 class="text-lg font-extrabold text-lilac-900">
+            🔗 官方社群傳送門
+          </h3>
+          <p class="text-xs sm:text-sm text-lilac-900/80 leading-relaxed">
+            前往官方 Instagram 與 YouTube
+            頻道，查看最新音樂動態、幕後花絮與演出公告。
+          </p>
+          <div class="flex flex-wrap gap-2.5 pt-1">
+            <a
+              href="https://www.instagram.com/dlwlrma/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="px-4 py-2 rounded-full bg-lilac-800 text-white text-xs font-bold hover:bg-lilac-600 transition-colors"
+            >
+              Instagram (@dlwlrma)
+            </a>
+            <a
+              href="https://www.youtube.com/@dlwlrma"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="px-4 py-2 rounded-full bg-uaena-yellow text-lilac-900 text-xs font-bold hover:bg-uaena-gold transition-colors"
+            >
+              YouTube (이지금)
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <!-- 最愛人生歌曲投票 -->
+        <div
+          class="lg:col-span-5 bg-white rounded-3xl p-6 border border-lilac-200/80 shadow-sm space-y-4"
+        >
+          <div>
+            <h3 class="text-lg font-extrabold text-lilac-900">
+              🗳️ UAENA 最愛人生歌曲投票
+            </h3>
+            <p class="text-xs text-lilac-700 mt-1">
+              點選歌曲即可投票或切換選擇，即時查看得票比例
+            </p>
+          </div>
+          <div id="poll-list" class="space-y-3"></div>
+        </div>
+
+        <!-- 互動小遊戲區 -->
+        <div
+          class="lg:col-span-7 bg-white rounded-3xl p-6 border border-lilac-200/80 shadow-sm space-y-5"
+        >
+          <div
+            class="flex flex-col sm:flex-row sm:items-center justify-between gap-3"
+          >
+            <div>
+              <h3 class="text-lg font-extrabold text-lilac-900">
+                🎮 UAENA 互動小遊戲
+              </h3>
+              <p class="text-xs text-lilac-700 mt-0.5">
+                選擇鐵粉猜歌＆線索挑戰，或體驗丁香花海翻牌配對
+              </p>
+            </div>
+            <div
+              class="grid grid-cols-2 gap-2 bg-lilac-50 p-1.5 rounded-2xl border border-lilac-200/70"
+            >
+              <button
+                id="tab-trivia-btn"
+                type="button"
+                onclick="switchGameTab('trivia')"
+                class="py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold bg-lilac-800 text-white shadow-xs transition-all"
+              >
+                猜歌＆線索挑戰
+              </button>
+              <button
+                id="tab-memory-btn"
+                type="button"
+                onclick="switchGameTab('memory')"
+                class="py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold text-lilac-900 hover:bg-lilac-100 transition-all"
+              >
+                丁香花海翻牌配對
+              </button>
+            </div>
+          </div>
+
+          <!-- 選項二：UAENA 鐵粉猜歌＆作品線索大挑戰 -->
+          <div id="game-trivia-panel" class="space-y-4">
+            <div
+              class="rounded-2xl bg-lilac-50/90 p-4 sm:p-5 border border-lilac-200/80 space-y-4"
+            >
+              <div
+                class="flex flex-wrap items-center justify-between gap-2 text-xs font-bold text-lilac-900"
+              >
+                <div class="flex flex-wrap items-center gap-2">
+                  <span
+                    class="px-3 py-1 rounded-full bg-white border border-lilac-200"
+                    >題目：<strong id="trivia-progress">1 / 6</strong></span
+                  >
+                  <span
+                    class="px-3 py-1 rounded-full bg-white border border-lilac-200"
+                    >得分：<strong id="trivia-score">0</strong></span
+                  >
+                  <span
+                    class="px-3 py-1 rounded-full bg-uaena-yellow text-lilac-900 border border-uaena-gold"
+                    >連勝：<strong id="trivia-streak">0</strong></span
+                  >
+                </div>
+                <button
+                  type="button"
+                  onclick="startTriviaGame()"
+                  class="px-3.5 py-1.5 rounded-full bg-lilac-800 text-white text-xs font-bold hover:bg-lilac-600 transition-colors"
+                >
+                  ↻ 重新出題
+                </button>
+              </div>
+
+              <div id="trivia-question-box" class="space-y-3">
+                <div
+                  id="trivia-category"
+                  class="inline-block px-2.5 py-0.5 rounded-full bg-lilac-200/70 text-lilac-900 text-[11px] font-bold"
+                ></div>
+                <h4
+                  id="trivia-question"
+                  class="text-base sm:text-lg font-extrabold text-lilac-900 leading-snug"
+                ></h4>
+                <div
+                  id="trivia-options"
+                  class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1"
+                ></div>
+              </div>
+
+              <div
+                id="trivia-feedback"
+                class="hidden p-3.5 rounded-2xl bg-white border border-lilac-200 text-xs sm:text-sm text-lilac-900 space-y-2"
+              >
+                <div id="trivia-result-text" class="font-extrabold"></div>
+                <div
+                  id="trivia-egg-text"
+                  class="text-lilac-800/90 leading-relaxed"
+                ></div>
+                <div class="pt-1">
+                  <button
+                    id="trivia-next-btn"
+                    type="button"
+                    onclick="nextTriviaQuestion()"
+                    class="px-4 py-2 rounded-full bg-lilac-800 text-white text-xs font-bold hover:bg-lilac-600 transition-colors"
+                  >
+                    下一題 →
+                  </button>
+                </div>
+              </div>
+
+              <div
+                id="trivia-summary"
+                class="hidden p-4 rounded-2xl bg-white border border-lilac-200 text-center space-y-2.5"
+              >
+                <div
+                  class="inline-block px-3 py-1 rounded-full bg-uaena-yellow text-lilac-900 text-xs font-extrabold"
+                  id="trivia-badge"
+                ></div>
+                <h4
+                  id="trivia-final-score"
+                  class="text-xl font-extrabold text-lilac-900"
+                ></h4>
+                <p
+                  id="trivia-final-comment"
+                  class="text-xs sm:text-sm text-lilac-800 leading-relaxed"
+                ></p>
+                <button
+                  type="button"
+                  onclick="startTriviaGame()"
+                  class="px-4 py-2 rounded-full bg-lilac-800 text-white text-xs font-bold hover:bg-lilac-600 transition-colors"
+                >
+                  再挑戰一次
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 選項三：丁香花海翻牌配對 -->
+          <div id="game-memory-panel" class="hidden space-y-4">
+            <div
+              class="rounded-2xl bg-lilac-50/90 p-4 sm:p-5 border border-lilac-200/80"
+            >
+              <div
+                class="flex flex-wrap items-center justify-between gap-2 mb-4"
+              >
+                <div
+                  class="flex flex-wrap items-center gap-2 text-xs font-bold text-lilac-900"
+                >
+                  <span
+                    class="px-3 py-1 rounded-full bg-white border border-lilac-200"
+                    >步數：<strong id="memory-moves">0</strong></span
+                  >
+                  <span
+                    class="px-3 py-1 rounded-full bg-white border border-lilac-200"
+                    >配對：<strong id="memory-matched">0</strong> / 8</span
+                  >
+                  <span
+                    id="memory-preview-badge"
+                    class="hidden px-3 py-1 rounded-full bg-uaena-yellow text-lilac-900 border border-uaena-gold animate-pulse"
+                    >👀 看牌倒數中（<strong id="memory-preview-sec">3.0</strong
+                    >s）</span
+                  >
+                </div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <button
+                    id="memory-start-peek-btn"
+                    type="button"
+                    onclick="startMemoryWithPeek()"
+                    class="px-3.5 py-1.5 rounded-full bg-uaena-yellow text-lilac-900 border border-uaena-gold hover:bg-uaena-gold text-xs font-extrabold shadow-xs transition-colors"
+                  >
+                    ▶ 開始遊戲（看牌 3 秒）
+                  </button>
+                  <button
+                    type="button"
+                    onclick="initMemoryGame(false)"
+                    class="px-3.5 py-1.5 rounded-full bg-lilac-800 text-white text-xs font-bold hover:bg-lilac-600 transition-colors"
+                  >
+                    ↻ 重新洗牌
+                  </button>
+                </div>
+              </div>
+
+              <div
+                id="memory-grid"
+                class="grid grid-cols-4 gap-2.5 sm:gap-3"
+              ></div>
+
+              <div
+                id="memory-win-box"
+                class="hidden mt-4 p-4 rounded-2xl bg-white border border-lilac-200 text-center space-y-2"
+              >
+                <div class="text-sm font-extrabold text-lilac-900">
+                  💜 恭喜完成丁香花海全盤配對！
+                </div>
+                <p id="memory-win-stats" class="text-xs text-lilac-800"></p>
+                <p class="text-xs text-lilac-600 font-semibold">
+                  「願每一天都像丁香花一樣綻放屬於你的光芒。」
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 專輯詳情彈窗 -->
+    <div
+      id="album-modal"
+      class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-xs p-4"
+    >
+      <div
+        class="bg-white rounded-3xl max-w-lg w-full p-6 shadow-xl border border-lilac-200 relative max-h-[90vh] overflow-y-auto"
+      >
+        <div
+          class="sticky top-0 z-20 flex items-center justify-between pb-3 mb-2 bg-white border-b border-lilac-100"
+        >
+          <span class="text-xs font-extrabold tracking-wider text-lilac-600"
+            >ALBUM TRACKLIST</span
+          >
+          <button
+            type="button"
+            onclick="closeAlbumModal()"
+            aria-label="關閉彈窗"
+            class="w-8 h-8 rounded-full bg-lilac-100 hover:bg-lilac-200 text-lilac-900 font-bold flex items-center justify-center"
+          >
+            ✕
+          </button>
+        </div>
+        <div id="modal-body"></div>
+      </div>
+    </div>
+
+    <footer class="bg-lilac-900 text-lilac-100 py-8 mt-16">
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs"
+      >
+        <div>
+          本網頁中之音樂與照片皆僅供作業展示與交流使用，無任何商業用途，著作權歸原創作者及所屬權利方所有。
+        </div>
+        <div class="text-uaena-yellow font-bold">I &amp; You × UAENA 💛💜</div>
+      </div>
+    </footer>
+
+    <script>
+      // =========================================================================
+      // 1. Career Timeline Data & Render (2008 - 2026)
+      // =========================================================================
+      const careerTimeline = [
+        {
+          year: "2008",
+          stage: "初試啼聲",
+          title: "以《Lost and Found》正式出道",
+          desc: "15 歲推出首張迷你專輯《Lost and Found》，以細膩嗓音踏出歌手第一步。",
+        },
+        {
+          year: "2010–2011",
+          stage: "國民聲線",
+          title: "〈好日子〉三段高音與《Dream High》",
+          desc: "憑藉〈好日子 (Good Day)〉三段高音與〈你和我〉打開知名度，並透過《Dream High》金必淑展現戲劇潛力。",
+        },
+        {
+          year: "2014–2017",
+          stage: "創作蛻變",
+          title: "《花書籤》翻唱與《Palette》創作轉型",
+          desc: "透過《花書籤》重新演繹經典老歌，接著在《Palette》中深入參與詞曲與製作，確立個人創作風格。",
+        },
+        {
+          year: "2018–2021",
+          stage: "雙棲綻放",
+          title: "《我的大叔》、《德魯納酒店》與《LILAC》",
+          desc: "以李至安、張滿月等角色留下深刻印記，音樂上推出《Love poem》與第五張正規專輯《LILAC》。",
+        },
+        {
+          year: "2022–2024",
+          stage: "世巡與影展",
+          title: "《嬰兒轉運站》、《The Winning》與《HEREH》世巡",
+          desc: "隨《嬰兒轉運站》登上坎城影展，推出迷你專輯《The Winning》，並完成《HEREH》世界巡迴演唱會。",
+        },
+        {
+          year: "2025–2026",
+          stage: "新作與巡演動向",
+          title: "《苦盡柑來遇見你》、2026 調整與新巡演預告",
+          desc: "2025 年推出《苦盡柑來遇見你》；2026 年曾因耳咽管開放症調整正規專輯與演唱會行程，隨後宣布將於 2027 年重啟世界巡演。",
+        },
+      ];
+
+      let activeTimelineYear = careerTimeline[careerTimeline.length - 1].year;
+
+      function renderTimeline() {
+        const btnWrap = document.getElementById("timeline-buttons");
+        const cardsWrap = document.getElementById("timeline-cards");
+        if (!btnWrap || !cardsWrap) return;
+
+        btnWrap.innerHTML = careerTimeline
+          .map((item) => {
+            const active = item.year === activeTimelineYear;
+            return `
+          <button
+            type="button"
+            onclick="selectTimeline('${item.year}')"
+            class="px-3.5 py-1.5 rounded-full text-xs font-extrabold transition-all ${
+              active
+                ? "bg-lilac-800 text-uaena-yellow shadow-xs"
+                : "bg-lilac-100 text-lilac-900 hover:bg-lilac-200"
+            }"
+          >
+            ${item.year} • ${item.stage}
+          </button>
+        `;
+          })
+          .join("");
+
+        cardsWrap.innerHTML = careerTimeline
+          .map((item, idx) => {
+            const active = item.year === activeTimelineYear;
+            return `
+          <div
+            onclick="selectTimeline('${item.year}')"
+            class="cursor-pointer p-4 sm:p-5 rounded-2xl border transition-all flex flex-col justify-between ${
+              active
+                ? "bg-lilac-50 border-2 border-lilac-600 shadow-xs"
+                : "bg-cream-50 border-lilac-200/80 hover:border-lilac-400 hover:bg-white"
+            }"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="px-2.5 py-0.5 rounded-full ${
+                  active
+                    ? "bg-lilac-800 text-uaena-yellow"
+                    : "bg-lilac-100 text-lilac-800"
+                } text-xs font-extrabold">
+                  0${idx + 1} | ${item.year}
+                </span>
+                <span class="text-[11px] font-bold text-lilac-600">${item.stage}</span>
+              </div>
+              <h4 class="text-sm sm:text-base font-extrabold text-lilac-900 leading-snug">${item.title}</h4>
+              <p class="text-xs text-lilac-900/80 leading-relaxed mt-2">${item.desc}</p>
+            </div>
+          </div>
+        `;
+          })
+          .join("");
+      }
+
+      function selectTimeline(year) {
+        activeTimelineYear = year;
+        renderTimeline();
+      }
+
+      // =========================================================================
+      // 2. Discography Data & Modal（如需更換專輯封面，請在程式碼中直接修改下方 cover 網址）
+      // =========================================================================
+      const albums = [
+        {
+          id: "the-winning",
+          title: "The Winning",
+          subtitle: "6th Mini Album",
+          year: "2024",
+          releaseDate: "2024.02.20",
+          type: "mini",
+          typeLabel: "迷你專輯",
+          selfWritten: true,
+          accent: "from-lilac-700 via-lilac-500 to-amber-300",
+          cover: (src = "The_winning.jpg"),
+          summary:
+            "以〈Shopper〉、〈Holssi〉與〈Love wins all〉勾勒在困境中依然保持好奇與溫柔的態度。",
+          tracks: [
+            "Shopper",
+            "홀씨 (Holssi)",
+            "Love wins all",
+            "관객이 될게 (I stan U)",
+            "Shh..",
+          ],
+          youtubeUrl: "https://www.youtube.com/@dlwlrma",
+          spotifyUrl: "https://open.spotify.com/artist/3HqSLtywi8E0ta28siIued",
+        },
+        {
+          id: "lilac",
+          title: "LILAC",
+          subtitle: "5th Full Album",
+          year: "2021",
+          releaseDate: "2021.03.25",
+          type: "full",
+          typeLabel: "正規專輯",
+          selfWritten: true,
+          accent: "from-purple-600 via-fuchsia-500 to-pink-400",
+          cover: "LILAC.jpg",
+          summary:
+            "透過復古迪斯可與明亮流行曲風，向二十代道別並展開充滿春意的新旅程。",
+          tracks: [
+            "라일락 (LILAC)",
+            "Flu",
+            "Coin",
+            "봄 안녕 봄 (Hi spring bye)",
+            "셀러브리티 (Celebrity)",
+            "어푸 (Ah puh)",
+          ],
+          youtubeUrl: "https://www.youtube.com/@dlwlrma",
+          spotifyUrl: "https://open.spotify.com/artist/3HqSLtywi8E0ta28siIued",
+        },
+        {
+          id: "love-poem",
+          title: "Love poem",
+          subtitle: "5th Mini Album",
+          year: "2019",
+          releaseDate: "2019.11.18",
+          type: "mini",
+          typeLabel: "迷你專輯",
+          selfWritten: true,
+          accent: "from-indigo-800 via-purple-700 to-rose-400",
+          cover: "Love Poem.png",
+          summary:
+            "將寫給聽眾的安慰化為詩句，既有〈Blueming〉的輕快告白，也有〈Love poem〉的深情守候。",
+          tracks: [
+            "unlucky",
+            "그 사람",
+            "Blueming",
+            "시간의 바깥 (Above the time)",
+            "자장가 (Lullaby)",
+            "Love poem",
+          ],
+          youtubeUrl: "https://www.youtube.com/@dlwlrma",
+          spotifyUrl: "https://open.spotify.com/artist/3HqSLtywi8E0ta28siIued",
+        },
+        {
+          id: "palette",
+          title: "Palette",
+          subtitle: "4th Full Album",
+          year: "2017",
+          releaseDate: "2017.04.21",
+          type: "full",
+          typeLabel: "正規專輯",
+          selfWritten: true,
+          accent: "from-amber-400 via-rose-400 to-indigo-600",
+          cover: (src = "Palette.jpg"),
+          summary:
+            "記錄二十五歲心境的調色盤，兼具〈밤편지〉的靜謐抒情與〈이런 엔딩〉的細膩敘事。",
+          tracks: [
+            "이 지금 (Dlwlrma)",
+            "팔레트 (Palette) (Feat. G-DRAGON)",
+            "이런 엔딩 (Ending Scene)",
+            "사랑이 잘 (Can't Love You Anymore)",
+            "밤편지 (Through the Night)",
+          ],
+          youtubeUrl: "https://www.youtube.com/@dlwlrma",
+          spotifyUrl: "https://open.spotify.com/artist/3HqSLtywi8E0ta28siIued",
+        },
+        {
+          id: "modern-times",
+          title: "Modern Times",
+          subtitle: "3rd Full Album",
+          year: "2013",
+          releaseDate: "2013.10.08",
+          type: "full",
+          typeLabel: "正規專輯",
+          selfWritten: true,
+          accent: "from-stone-700 via-amber-700 to-yellow-500",
+          cover: "Modern Times.jpeg",
+          summary:
+            "嘗試大樂隊爵士、搖滾與原聲吉他等多元編曲，展現復古摩登的音樂色彩。",
+          tracks: [
+            "분홍신 (The red shoes)",
+            "금요일에 만나요 (Friday)",
+            "그 애 참 이상하다",
+            "기다려",
+            "싫은 날",
+          ],
+          youtubeUrl: "https://www.youtube.com/@dlwlrma",
+          spotifyUrl: "https://open.spotify.com/artist/3HqSLtywi8E0ta28siIued",
+        },
+        {
+          id: "flower-bookmark",
+          title: "花書籤 I & II",
+          subtitle: "Remake Albums",
+          year: "2014 / 2017",
+          releaseDate: "2014.05.16",
+          type: "remake",
+          typeLabel: "花書籤系列",
+          selfWritten: false,
+          accent: "from-emerald-700 via-teal-600 to-lime-300",
+          cover: "花書籤.jpeg",
+          summary:
+            "像在書頁間夾進乾花般珍藏時代旋律，以溫潤聲線讓經典歌曲與新世代聽眾相遇。",
+          tracks: [
+            "나의 옛날이야기 (My old story)",
+            "꽃 (A flower)",
+            "가을 아침 (Autumn morning)",
+            "비밀의 화원 (Secret Garden)",
+          ],
+          youtubeUrl: "https://www.youtube.com/@dlwlrma",
+          spotifyUrl: "https://open.spotify.com/artist/3HqSLtywi8E0ta28siIued",
+        },
+        {
+          id: "real-good-day",
+          title: "Real & Real+",
+          subtitle: "3rd Mini Album & Single",
+          year: "2010 / 2011",
+          releaseDate: "2010.12.09",
+          type: "mini",
+          typeLabel: "迷你專輯",
+          selfWritten: false,
+          accent: "from-sky-600 via-blue-500 to-yellow-300",
+          cover: "Real.jpeg",
+          summary:
+            "以明亮節奏的〈좋은 날〉與戲劇感十足的〈나만 몰랐던 이야기〉展現寬廣音域。",
+          tracks: [
+            "좋은 날 (Good Day)",
+            "이게 아닌데",
+            "나만 몰랐던 이야기 (Only I didn't know)",
+            "잔소리 (Nagging)",
+          ],
+          youtubeUrl: "https://www.youtube.com/@dlwlrma",
+          spotifyUrl: "https://open.spotify.com/artist/3HqSLtywi8E0ta28siIued",
+        },
+        {
+          id: "strawberry-moon",
+          title: "strawberry moon & eight",
+          subtitle: "Digital Singles",
+          year: "2020 / 2021",
+          releaseDate: "2021.10.19",
+          type: "single",
+          typeLabel: "數位單曲",
+          selfWritten: true,
+          accent: "from-pink-500 via-rose-500 to-purple-700",
+          cover: "strawberrymoon.jpg",
+          summary:
+            "以奇幻夜空與青春記憶為主題的單曲企劃，在輕快與揪心之間留下鮮明印記。",
+          tracks: ["strawberry moon", "에잇 (eight) (Prod.&Feat. SUGA of BTS)"],
+          youtubeUrl: "https://www.youtube.com/@dlwlrma",
+          spotifyUrl: "https://open.spotify.com/artist/3HqSLtywi8E0ta28siIued",
+        },
+      ];
+
+      function renderAlbums(filter = "all") {
+        const grid = document.getElementById("albums-grid");
+        if (!grid) return;
+
+        const list =
+          filter === "all" ? albums : albums.filter((a) => a.type === filter);
+
+        grid.innerHTML = list
+          .map(
+            (album) => `
+        <article
+          onclick="openAlbumModal('${album.id}')"
+          class="cursor-pointer bg-white rounded-3xl overflow-hidden border border-lilac-200/80 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all flex flex-col justify-between group"
+        >
+          <div>
+            <div class="relative aspect-[16/10] bg-gradient-to-br ${album.accent} overflow-hidden">
+              <img
+                src="${album.cover}"
+                alt="${album.title} 專輯封面"
+                onerror="this.onerror=null;this.src='https://placehold.co/600x400/462B6E/E6F527?text=IU';"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent pointer-events-none"></div>
+
+              <div class="absolute top-3 left-3 right-3 flex items-center justify-between gap-2 pointer-events-none">
+                <span class="px-2.5 py-0.5 rounded-full bg-white/90 text-lilac-900 text-[11px] font-bold shadow-xs">
+                  ${album.typeLabel}
+                </span>
+              </div>
+
+              <div class="absolute bottom-3 left-4 right-4 text-white pointer-events-none">
+                <div class="flex items-center justify-between text-[11px] text-uaena-yellow font-bold">
+                  <span>${album.subtitle}</span>
+                  <span>${album.year}</span>
+                </div>
+                <h3 class="text-lg sm:text-xl font-extrabold mt-0.5">${album.title}</h3>
+              </div>
+            </div>
+
+            <div class="p-5">
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="text-xs text-lilac-600 font-semibold">發行：${album.releaseDate}</span>
+                ${
+                  album.selfWritten
+                    ? '<span class="px-2.5 py-0.5 rounded-full bg-uaena-yellow/80 text-lilac-900 text-[11px] font-bold">✍️ 參與詞曲創作</span>'
+                    : '<span class="px-2.5 py-0.5 rounded-full bg-lilac-100 text-lilac-800 text-[11px] font-semibold">企劃精選</span>'
+                }
+              </div>
+              <p class="text-xs sm:text-sm text-lilac-900/80 leading-relaxed line-clamp-2">${album.summary}</p>
+            </div>
+          </div>
+
+          <div class="px-5 pb-5 pt-2 flex items-center justify-between text-xs font-bold text-lilac-700 border-t border-cream-200">
+            <span>查看曲目與試聽連結</span>
+            <span class="group-hover:translate-x-1 transition-transform">→</span>
+          </div>
+        </article>
+      `,
+          )
+          .join("");
+      }
+
+      function openAlbumModal(albumId) {
+        const album = albums.find((a) => a.id === albumId);
+        const modal = document.getElementById("album-modal");
+        const body = document.getElementById("modal-body");
+        if (!album || !modal || !body) return;
+
+        body.innerHTML = `
+        <div class="relative rounded-2xl overflow-hidden aspect-[16/9] bg-gradient-to-br ${album.accent} mb-5">
+          <img
+            src="${album.cover}"
+            alt="${album.title}"
+            onerror="this.onerror=null;this.src='https://placehold.co/640x360/462B6E/E6F527?text=IU';"
+            class="w-full h-full object-cover"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
+          <div class="absolute bottom-3 left-4 right-4 text-white">
+            <span class="text-xs text-uaena-yellow font-bold">${album.typeLabel} • ${album.releaseDate}</span>
+            <h3 class="text-2xl font-extrabold">${album.title}</h3>
+          </div>
+        </div>
+
+        <p class="text-sm text-lilac-900/85 leading-relaxed mb-5">${album.summary}</p>
+
+        <h4 class="text-xs font-bold uppercase tracking-wider text-lilac-600 mb-2.5">收錄曲目</h4>
+        <ul class="space-y-1.5 mb-6 text-sm text-lilac-900">
+          ${album.tracks
+            .map(
+              (t, i) => `
+            <li class="flex items-center gap-2.5 px-3 py-2 rounded-xl bg-lilac-50 border border-lilac-200/60">
+              <span class="text-xs font-bold text-lilac-600 w-5">${i + 1}.</span>
+              <span class="font-medium">${t}</span>
+            </li>
+          `,
+            )
+            .join("")}
+        </ul>
+
+        <div class="flex flex-wrap gap-3">
+          <a href="${album.youtubeUrl}" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2.5 px-4 rounded-full bg-lilac-800 text-white text-xs sm:text-sm font-bold hover:bg-lilac-600 transition-colors">
+            ▶️ 前往 YouTube 官方頻道
+          </a>
+          <a href="${album.spotifyUrl}" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2.5 px-4 rounded-full bg-uaena-yellow text-lilac-900 text-xs sm:text-sm font-bold hover:bg-uaena-gold transition-colors">
+            🎧 前往 Spotify 聆聽
+          </a>
+        </div>
+      `;
+
+        modal.classList.remove("hidden");
+        modal.classList.add("flex");
+      }
+
+      function closeAlbumModal() {
+        const modal = document.getElementById("album-modal");
+        if (!modal) return;
+        modal.classList.add("hidden");
+        modal.classList.remove("flex");
+      }
+
+      // =========================================================================
+      // 3. Filmography Data & Posters（如需更換劇照/海報，請在程式碼中直接修改下方 poster 網址）
+      // =========================================================================
+      const filmography = [
+        {
+          id: "when-life-gives-you-tangerines",
+          title: "苦盡柑來遇見你",
+          role: "飾 吳愛純",
+          year: "2025",
+          category: "drama",
+          categoryLabel: "電視劇",
+          poster: "苦盡甘來.jpeg",
+          desc: "圍繞濟州島四季更迭展開的群像故事，描寫愛純在時代變遷中保有的直率與韌性。",
+        },
+        {
+          id: "hotel-del-luna",
+          title: "德魯納酒店",
+          role: "飾 張滿月",
+          year: "2019",
+          category: "drama",
+          categoryLabel: "電視劇",
+          poster: "德魯納酒店.jpg",
+          desc: "背負千年牽絆的客棧社長張滿月，在華麗外表與漫長等待之間展現孤傲與柔情。",
+        },
+        {
+          id: "my-mister",
+          title: "我的大叔",
+          role: "飾 李至安",
+          year: "2018",
+          category: "drama",
+          categoryLabel: "電視劇",
+          poster: "我的大叔.png",
+          desc: "以冷靜寫實的鏡頭刻畫生活重擔，透過彼此陪伴映照出人際間最安靜的善意。",
+        },
+        {
+          id: "moon-lovers",
+          title: "月之戀人－步步驚心：麗",
+          role: "飾 解樹",
+          year: "2016",
+          category: "drama",
+          categoryLabel: "電視劇",
+          poster: "月之戀人.jpg",
+          desc: "現代女孩意外來到高麗皇室，在權力波瀾與真摯情感中見證命運的轉折。",
+        },
+        {
+          id: "broker",
+          title: "嬰兒轉運站 (Broker)",
+          role: "飾 文素英",
+          year: "2022",
+          category: "movie",
+          categoryLabel: "電影與短片",
+          poster: "嬰兒轉運站.jpg",
+          desc: "公路電影形式展開的溫柔旅程，讓一群原本沒有血緣的人在同行中重新理解家人意義。",
+        },
+        {
+          id: "ost-collection",
+          title: "經典戲劇 OST 合輯",
+          role: "〈獻上我心〉、〈Someday〉等",
+          year: "2011–2020",
+          category: "ost",
+          categoryLabel: "經典 OST",
+          poster:
+            "https://placehold.co/600x400/8F64CE/FDFCFA?text=IU+Drama+OST",
+          desc: "以歌聲為劇集情緒收尾或點題，讓旋律成為許多觀眾回顧戲劇時的第一個記憶線索。",
+        },
+      ];
+
+      function renderFilmography(filter = "all") {
+        const grid = document.getElementById("filmography-grid");
+        if (!grid) return;
+
+        const list =
+          filter === "all"
+            ? filmography
+            : filmography.filter((f) => f.category === filter);
+
+        grid.innerHTML = list
+          .map(
+            (item) => `
+        <article class="bg-white rounded-3xl overflow-hidden border border-lilac-200/80 shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+          <div>
+            <div class="relative aspect-[16/10] bg-lilac-100 overflow-hidden">
+              <img
+                src="${item.poster}"
+                alt="${item.title} 海報"
+                onerror="this.onerror=null;this.src='https://placehold.co/600x400/462B6E/E6F527?text=IU';"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/65 via-transparent to-transparent pointer-events-none"></div>
+              <div class="absolute top-3 left-3 right-3 flex items-center justify-between gap-2 pointer-events-none">
+                <span class="px-2.5 py-0.5 rounded-full bg-white/90 text-lilac-900 text-[11px] font-bold">
+                  ${item.categoryLabel} • ${item.year}
+                </span>
+              </div>
+              <div class="absolute bottom-3 left-4 right-4 text-white pointer-events-none">
+                <h3 class="text-lg sm:text-xl font-extrabold">${item.title}</h3>
+                <p class="text-xs text-uaena-yellow font-semibold mt-0.5">${item.role}</p>
+              </div>
+            </div>
+            <div class="p-5">
+              <p class="text-xs sm:text-sm text-lilac-900/80 leading-relaxed">${item.desc}</p>
+            </div>
+          </div>
+        </article>
+      `,
+          )
+          .join("");
+      }
+
+      // =========================================================================
+      // 4. Song Poll
+      // =========================================================================
+      const pollSongs = [
+        { id: "night-letter", title: "밤편지 (Through the Night)", votes: 148 },
+        { id: "lilac-song", title: "라일락 (LILAC)", votes: 126 },
+        { id: "love-wins-all", title: "Love wins all", votes: 139 },
+        { id: "blueming", title: "Blueming", votes: 104 },
+        { id: "good-day", title: "좋은 날 (Good Day)", votes: 118 },
+      ];
+
+      let selectedPollId = null;
+
+      function voteSong(songId) {
+        if (selectedPollId === songId) {
+          const prev = pollSongs.find((s) => s.id === songId);
+          if (prev && prev.votes > 0) prev.votes -= 1;
+          selectedPollId = null;
+        } else {
+          if (selectedPollId) {
+            const prev = pollSongs.find((s) => s.id === selectedPollId);
+            if (prev && prev.votes > 0) prev.votes -= 1;
+          }
+          const next = pollSongs.find((s) => s.id === songId);
+          if (next) next.votes += 1;
+          selectedPollId = songId;
+        }
+        renderPoll();
+      }
+
+      function renderPoll() {
+        const list = document.getElementById("poll-list");
+        if (!list) return;
+
+        const totalVotes = pollSongs.reduce((sum, s) => sum + s.votes, 0) || 1;
+
+        list.innerHTML = pollSongs
+          .map((song) => {
+            const pct = Math.round((song.votes / totalVotes) * 100);
+            const isSelected = song.id === selectedPollId;
+            return `
+          <button
+            type="button"
+            onclick="voteSong('${song.id}')"
+            class="w-full text-left p-3.5 rounded-2xl border transition-all ${
+              isSelected
+                ? "bg-lilac-50 border-lilac-600 shadow-xs"
+                : "bg-cream-50 border-lilac-200/70 hover:bg-lilac-50/60"
+            }"
+          >
+            <div class="flex items-center justify-between gap-2 text-xs sm:text-sm font-bold text-lilac-900 mb-1.5">
+              <span>${isSelected ? "💛 " : ""}${song.title}</span>
+              <span class="text-xs text-lilac-700">${song.votes} 票 (${pct}%)</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-lilac-100 overflow-hidden">
+              <div class="h-full rounded-full bg-lilac-600 transition-all duration-300" style="width: ${pct}%"></div>
+            </div>
+          </button>
+        `;
+          })
+          .join("");
+      }
+
+      // =========================================================================
+      // 5. Interactive Games (Option 2 Trivia & Option 3 Memory Flip)
+      // =========================================================================
+      function switchGameTab(tab) {
+        const triviaTab = document.getElementById("tab-trivia-btn");
+        const memoryTab = document.getElementById("tab-memory-btn");
+        const triviaPanel = document.getElementById("game-trivia-panel");
+        const memoryPanel = document.getElementById("game-memory-panel");
+        if (!triviaTab || !memoryTab || !triviaPanel || !memoryPanel) return;
+
+        if (tab === "trivia") {
+          triviaTab.className =
+            "py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold bg-lilac-800 text-white shadow-xs transition-all";
+          memoryTab.className =
+            "py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold text-lilac-900 hover:bg-lilac-100 transition-all";
+          triviaPanel.classList.remove("hidden");
+          memoryPanel.classList.add("hidden");
+        } else {
+          memoryTab.className =
+            "py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold bg-lilac-800 text-white shadow-xs transition-all";
+          triviaTab.className =
+            "py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold text-lilac-900 hover:bg-lilac-100 transition-all";
+          memoryPanel.classList.remove("hidden");
+          triviaPanel.classList.add("hidden");
+          startMemoryWithPeek();
+        }
+      }
+
+      const triviaBank = [
+        {
+          category: "歌詞與意境猜歌",
+          question:
+            "「想把你送給我的那份心意，折成紙飛機飛向你的窗前」最貼近哪一首歌曲的溫柔氛圍？",
+          options: [
+            "밤편지 (Through the Night)",
+            "Celebrity",
+            "Coin",
+            "Holssi",
+          ],
+          answer: 0,
+          egg: "知恩小彩蛋：〈밤편지〉由 IU 親自填詞並參與作曲，細膩的吉他與弦樂讓許多聽眾在夜晚感到安心。",
+        },
+        {
+          category: "戲劇角色線索",
+          question:
+            "在《德魯納酒店》中，經營只招待幽靈的客棧、個性鮮明又華麗的社長名字是？",
+          options: ["解樹", "李至安", "張滿月", "吳愛純"],
+          answer: 2,
+          egg: "知恩小彩蛋：張滿月社長在劇中換穿了多套風格迥異的華服，每一次登場都令人印象深刻。",
+        },
+        {
+          category: "里程碑小知識",
+          question:
+            "IU 官方粉絲名「UAENA（유애나）」的韓文發音與哪一句話諧音？",
+          options: [
+            "永遠在一起",
+            "我愛你（사랑해）",
+            "你很漂亮（예쁘다）",
+            "好日子（좋은 날）",
+          ],
+          answer: 1,
+          egg: "知恩小彩蛋：유애나（Yu-ae-na）與「我愛你」諧音，象徵 IU 與粉絲之間緊密的情感連結。",
+        },
+        {
+          category: "音樂作品線索",
+          question:
+            "以丁香花為主題、象徵告別二十代並迎向新階段的第五張正規專輯名稱是？",
+          options: ["Modern Times", "Palette", "LILAC", "Love poem"],
+          answer: 2,
+          egg: "知恩小彩蛋：〈LILAC〉MV 以復古列車與繽紛色彩呈現告別與出發的浪漫意象。",
+        },
+        {
+          category: "戲劇角色線索",
+          question:
+            "在《我的大叔》中，沉默卻堅韌、在逆境中逐漸學會信任他人的角色是？",
+          options: ["李至安", "金必淑", "張滿月", "文素英"],
+          answer: 0,
+          egg: "知恩小彩蛋：李至安這個角色讓許多觀眾看見 IU 內斂而富有層次的演技實力。",
+        },
+        {
+          category: "巡演與應援",
+          question: "UAENA 在演唱會上最標誌性的應援燈海顏色是？",
+          options: ["天藍色", "螢光黃", "珊瑚粉", "純白色"],
+          answer: 1,
+          egg: "知恩小彩蛋：每當全場亮起螢光黃應援燈海時，總會成為演唱會中最耀眼動人的畫面。",
+        },
+      ];
+
+      let triviaQuestions = [];
+      let triviaIndex = 0;
+      let triviaScore = 0;
+      let triviaStreak = 0;
+      let triviaAnswered = false;
+
+      function startTriviaGame() {
+        triviaQuestions = [...triviaBank].sort(() => Math.random() - 0.5);
+        triviaIndex = 0;
+        triviaScore = 0;
+        triviaStreak = 0;
+        triviaAnswered = false;
+
+        document
+          .getElementById("trivia-question-box")
+          .classList.remove("hidden");
+        document.getElementById("trivia-feedback").classList.add("hidden");
+        document.getElementById("trivia-summary").classList.add("hidden");
+
+        renderTriviaQuestion();
+      }
+
+      function renderTriviaQuestion() {
+        const q = triviaQuestions[triviaIndex];
+        if (!q) return;
+        triviaAnswered = false;
+
+        document.getElementById("trivia-progress").textContent =
+          `${triviaIndex + 1} / ${triviaQuestions.length}`;
+        document.getElementById("trivia-score").textContent =
+          String(triviaScore);
+        document.getElementById("trivia-streak").textContent =
+          String(triviaStreak);
+        document.getElementById("trivia-category").textContent = q.category;
+        document.getElementById("trivia-question").textContent = q.question;
+        document.getElementById("trivia-feedback").classList.add("hidden");
+
+        const optionsEl = document.getElementById("trivia-options");
+        optionsEl.innerHTML = q.options
+          .map(
+            (opt, idx) => `
+        <button
+          type="button"
+          onclick="selectTriviaOption(${idx})"
+          class="p-3 rounded-2xl bg-white hover:bg-lilac-100 border border-lilac-200 text-left text-xs sm:text-sm font-bold text-lilac-900 transition-colors"
+        >
+          ${String.fromCharCode(65 + idx)}. ${opt}
+        </button>
+      `,
+          )
+          .join("");
+      }
+
+      function selectTriviaOption(idx) {
+        if (triviaAnswered) return;
+        triviaAnswered = true;
+
+        const q = triviaQuestions[triviaIndex];
+        const isCorrect = idx === q.answer;
+        const feedback = document.getElementById("trivia-feedback");
+        const resultText = document.getElementById("trivia-result-text");
+        const eggText = document.getElementById("trivia-egg-text");
+        const nextBtn = document.getElementById("trivia-next-btn");
+
+        if (isCorrect) {
+          triviaStreak += 1;
+          const gained = 100 + Math.max(0, (triviaStreak - 1) * 25);
+          triviaScore += gained;
+          resultText.textContent = `🎉 答對了！獲得 ${gained} 分（目前連勝 ${triviaStreak}）`;
+          resultText.className = "font-extrabold text-emerald-700";
+        } else {
+          triviaStreak = 0;
+          resultText.textContent = `💜 差一點！正確答案是「${q.options[q.answer]}」`;
+          resultText.className = "font-extrabold text-lilac-800";
+        }
+
+        document.getElementById("trivia-score").textContent =
+          String(triviaScore);
+        document.getElementById("trivia-streak").textContent =
+          String(triviaStreak);
+        eggText.textContent = q.egg;
+        nextBtn.textContent =
+          triviaIndex + 1 >= triviaQuestions.length
+            ? "查看結算徽章 →"
+            : "下一題 →";
+        feedback.classList.remove("hidden");
+      }
+
+      function nextTriviaQuestion() {
+        if (triviaIndex + 1 < triviaQuestions.length) {
+          triviaIndex += 1;
+          renderTriviaQuestion();
+        } else {
+          showTriviaSummary();
+        }
+      }
+
+      function showTriviaSummary() {
+        document.getElementById("trivia-question-box").classList.add("hidden");
+        document.getElementById("trivia-feedback").classList.add("hidden");
+
+        const summary = document.getElementById("trivia-summary");
+        const badge = document.getElementById("trivia-badge");
+        const finalScore = document.getElementById("trivia-final-score");
+        const finalComment = document.getElementById("trivia-final-comment");
+
+        let badgeName = "💜 Palette 調色盤探索者";
+        let comment =
+          "你對李知恩的作品已經相當熟悉囉！再挑戰幾次說不定能衝上更高分。";
+        if (triviaScore >= 650) {
+          badgeName = "💛 資深 UAENA 鐵粉認證";
+          comment =
+            "太厲害了！無論是歌曲細節、角色線索還是應援記憶都難不倒你。";
+        } else if (triviaScore >= 400) {
+          badgeName = "🪻 丁香花海應援夥伴";
+          comment = "表現很棒！每一題的知恩小彩蛋都讓這趟回憶旅程更豐富了。";
+        }
+
+        badge.textContent = badgeName;
+        finalScore.textContent = `總分：${triviaScore} 分`;
+        finalComment.textContent = comment;
+        summary.classList.remove("hidden");
+      }
+
+      // Option 3: Lilac Memory Flip Game（如需更換翻牌圖卡，請在程式碼中直接修改下方各組的 defaultImg 網址）
+      const memoryPairs = [
+        {
+          key: "lilac",
+          label: "LILAC",
+          icon: "🪻",
+          defaultImg: "https://placehold.co/240x240/7649B5/FDFCFA?text=LILAC",
+        },
+        {
+          key: "palette",
+          label: "Palette",
+          icon: "🎨",
+          defaultImg: "https://placehold.co/240x240/8F64CE/E6F527?text=Palette",
+        },
+        {
+          key: "blueming",
+          label: "Blueming",
+          icon: "💙",
+          defaultImg:
+            "https://placehold.co/240x240/3B6EA5/FDFCFA?text=Blueming",
+        },
+        {
+          key: "lovewins",
+          label: "Love wins all",
+          icon: "🕊️",
+          defaultImg:
+            "https://placehold.co/240x240/462B6E/E6F527?text=Love+wins+all",
+        },
+        {
+          key: "luna",
+          label: "德魯納酒店",
+          icon: "🌙",
+          defaultImg:
+            "https://placehold.co/240x240/2D2438/E6F527?text=Del+Luna",
+        },
+        {
+          key: "tangerine",
+          label: "苦盡柑來",
+          icon: "🍊",
+          defaultImg:
+            "https://placehold.co/240x240/D97724/FDFCFA?text=Tangerine",
+        },
+        {
+          key: "lightstick",
+          label: "螢光黃應援",
+          icon: "💛",
+          defaultImg:
+            "https://placehold.co/240x240/3D4400/E6F527?text=UAENA+%F0%9F%92%9B",
+        },
+        {
+          key: "iuaena",
+          label: "IUAENA",
+          icon: "💜",
+          defaultImg: "https://placehold.co/240x240/5B3496/FDFCFA?text=IUAENA",
+        },
+      ];
+
+      let memoryCards = [];
+      let flippedIndices = [];
+      let matchedCount = 0;
+      let memoryMoves = 0;
+      let memoryLock = false;
+      let memoryPreviewTimer = null;
+      let memoryCountdownInterval = null;
+
+      function clearMemoryTimers() {
+        if (memoryPreviewTimer) {
+          clearTimeout(memoryPreviewTimer);
+          memoryPreviewTimer = null;
+        }
+        if (memoryCountdownInterval) {
+          clearInterval(memoryCountdownInterval);
+          memoryCountdownInterval = null;
+        }
+      }
+
+      function triggerMemoryPreview(durationSec = 3.0) {
+        clearMemoryTimers();
+        flippedIndices = [];
+        memoryLock = true;
+
+        memoryCards.forEach((c) => {
+          if (!c.matched) c.flipped = true;
+        });
+        renderMemoryGrid();
+
+        const badge = document.getElementById("memory-preview-badge");
+        const secEl = document.getElementById("memory-preview-sec");
+        let remainingSec = durationSec;
+        if (badge && secEl) {
+          secEl.textContent = remainingSec.toFixed(1);
+          badge.classList.remove("hidden");
+        }
+
+        memoryCountdownInterval = setInterval(() => {
+          remainingSec = Math.max(0, remainingSec - 0.1);
+          if (secEl) secEl.textContent = remainingSec.toFixed(1);
+        }, 100);
+
+        memoryPreviewTimer = setTimeout(() => {
+          clearMemoryTimers();
+          if (badge) badge.classList.add("hidden");
+          memoryCards.forEach((c) => {
+            if (!c.matched) c.flipped = false;
+          });
+          memoryLock = false;
+          renderMemoryGrid();
+        }, durationSec * 1000);
+      }
+
+      function startMemoryWithPeek() {
+        initMemoryGame(true);
+      }
+
+      function initMemoryGame(withPeek = true) {
+        clearMemoryTimers();
+        const deck = [...memoryPairs, ...memoryPairs]
+          .map((item, idx) => ({
+            ...item,
+            uid: idx,
+            flipped: false,
+            matched: false,
+          }))
+          .sort(() => Math.random() - 0.5);
+
+        memoryCards = deck;
+        flippedIndices = [];
+        matchedCount = 0;
+        memoryMoves = 0;
+
+        document.getElementById("memory-moves").textContent = "0";
+        document.getElementById("memory-matched").textContent = "0";
+        document.getElementById("memory-win-box").classList.add("hidden");
+
+        if (withPeek) {
+          triggerMemoryPreview(3.0);
+        } else {
+          const badge = document.getElementById("memory-preview-badge");
+          if (badge) badge.classList.add("hidden");
+          memoryLock = false;
+          renderMemoryGrid();
+        }
+      }
+
+      function renderMemoryGrid() {
+        const grid = document.getElementById("memory-grid");
+        if (!grid) return;
+
+        grid.innerHTML = memoryCards
+          .map((card, idx) => {
+            const revealed = card.flipped || card.matched;
+            return `
+          <button
+            type="button"
+            onclick="flipMemoryCard(${idx})"
+            class="relative h-24 sm:h-28 rounded-2xl overflow-hidden flex flex-col items-center justify-center text-center transition-all border ${
+              card.matched
+                ? "border-2 border-uaena-gold shadow-inner"
+                : revealed
+                  ? "bg-white border-lilac-500 shadow-xs"
+                  : "bg-gradient-to-br from-lilac-600 to-lilac-800 border-lilac-700 text-white hover:from-lilac-500 hover:to-lilac-700 shadow-xs"
+            }"
+          >
+            ${
+              revealed
+                ? `
+                  <img
+                    src="${card.defaultImg}"
+                    alt="${card.label}"
+                    onerror="this.onerror=null;this.src='https://placehold.co/240x240/7649B5/FDFCFA?text=IU';"
+                    class="absolute inset-0 w-full h-full object-cover"
+                  />
+                  <div class="relative z-10 w-full mt-auto bg-black/65 px-1.5 py-1 text-white">
+                    <span class="block text-[10px] sm:text-xs font-bold leading-tight truncate">${card.icon} ${card.label}</span>
+                  </div>
+                `
+                : `
+                  <span class="text-lg font-extrabold text-uaena-yellow">IU</span>
+                  <span class="text-[10px] text-lilac-100 mt-0.5">UAENA</span>
+                `
+            }
+          </button>
+        `;
+          })
+          .join("");
+      }
+
+      function flipMemoryCard(idx) {
+        if (memoryLock) return;
+        const card = memoryCards[idx];
+        if (!card || card.flipped || card.matched) return;
+
+        card.flipped = true;
+        flippedIndices.push(idx);
+        renderMemoryGrid();
+
+        if (flippedIndices.length === 2) {
+          memoryMoves += 1;
+          document.getElementById("memory-moves").textContent =
+            String(memoryMoves);
+          memoryLock = true;
+
+          const [firstIdx, secondIdx] = flippedIndices;
+          const firstCard = memoryCards[firstIdx];
+          const secondCard = memoryCards[secondIdx];
+
+          if (firstCard.key === secondCard.key) {
+            firstCard.matched = true;
+            secondCard.matched = true;
+            matchedCount += 1;
+            document.getElementById("memory-matched").textContent =
+              String(matchedCount);
+            flippedIndices = [];
+            memoryLock = false;
+            renderMemoryGrid();
+
+            if (matchedCount === memoryPairs.length) {
+              document.getElementById("memory-win-stats").textContent =
+                `你總共用了 ${memoryMoves} 步完成全部 8 組配對！`;
+              document
+                .getElementById("memory-win-box")
+                .classList.remove("hidden");
+            }
+          } else {
+            setTimeout(() => {
+              firstCard.flipped = false;
+              secondCard.flipped = false;
+              flippedIndices = [];
+              memoryLock = false;
+              renderMemoryGrid();
+            }, 700);
+          }
+        }
+      }
+
+      // =========================================================================
+      // 6. Disc Music Player Controller（支援本機 MP3、內建旋律備援與曲目說明）
+      // =========================================================================
+      const DISC_MUSIC_CONFIG = {
+        title: "IU - Dear my crazy soulmate",
+        videoId: "IHIt9S2DWcQ",
+        localFile: "IU 'Dear my crazy soulmate' MV.mp3",
+        ytMusicUrl: "https://music.youtube.com/watch?v=IHIt9S2DWcQ",
+      };
+
+      let isYtPlaying = false;
+      let isFallbackSynth = false;
+      let synthAudioCtx = null;
+      let synthInterval = null;
+
+      function startFallbackMelody() {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return;
+        if (!synthAudioCtx) synthAudioCtx = new AudioCtx();
+        if (synthAudioCtx.state === "suspended") {
+          synthAudioCtx.resume();
+        }
+
+        const notes = [523.25, 659.25, 783.99, 659.25, 587.33, 783.99];
+        let step = 0;
+
+        stopFallbackMelody();
+        isFallbackSynth = true;
+        synthInterval = setInterval(() => {
+          if (!isYtPlaying || !synthAudioCtx) return;
+          const now = synthAudioCtx.currentTime;
+          const osc = synthAudioCtx.createOscillator();
+          const gain = synthAudioCtx.createGain();
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(notes[step % notes.length], now);
+          gain.gain.setValueAtTime(0.001, now);
+          gain.gain.exponentialRampToValueAtTime(0.06, now + 0.04);
+          gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.45);
+          osc.connect(gain);
+          gain.connect(synthAudioCtx.destination);
+          osc.start(now);
+          osc.stop(now + 0.48);
+          step += 1;
+        }, 480);
+      }
+
+      function stopFallbackMelody() {
+        isFallbackSynth = false;
+        if (synthInterval) {
+          clearInterval(synthInterval);
+          synthInterval = null;
+        }
+      }
+
+      function updateDiscYtUI() {
+        const btn = document.getElementById("disc-yt-btn");
+        const discSvg = document.getElementById("vinyl-disc-svg");
+        const centerLabel = document.getElementById("disc-center-label");
+        const pill = document.getElementById("disc-status-pill");
+        const statusIcon = document.getElementById("disc-status-icon");
+        const statusText = document.getElementById("disc-status-text");
+        const badgeEl = document.getElementById("now-playing-badge");
+        const titleEl = document.getElementById("now-playing-title");
+        const descEl = document.getElementById("now-playing-desc");
+
+        if (btn) btn.setAttribute("aria-pressed", String(isYtPlaying));
+        if (discSvg) {
+          discSvg.classList.toggle("disc-spinning", isYtPlaying);
+        }
+        if (centerLabel) {
+          centerLabel.textContent = isYtPlaying ? "⏸ PAUSE" : "▶ PLAY";
+        }
+        if (titleEl) {
+          titleEl.textContent = `${DISC_MUSIC_CONFIG.title} (${DISC_MUSIC_CONFIG.videoId})`;
+        }
+
+        if (pill && statusIcon && statusText) {
+          if (isYtPlaying) {
+            pill.className =
+              "absolute -bottom-2 left-1/2 -translate-x-1/2 whitespace-nowrap px-3.5 py-1 rounded-full bg-uaena-yellow text-lilac-900 text-[11px] font-extrabold shadow-md border border-uaena-gold flex items-center gap-1";
+            statusIcon.textContent = "⏸";
+            statusText.textContent = "播放中 • 點擊暫停";
+            if (badgeEl) {
+              badgeEl.textContent = isFallbackSynth
+                ? "內建旋律備援"
+                : "本機音檔播放中";
+            }
+            if (descEl) {
+              descEl.textContent = isFallbackSynth
+                ? `目前找不到或無法讀取本機 MP3，已自動切換為瀏覽器內建柔和旋律；若想聆聽原曲可點選下方 YouTube Music 連結。`
+                : `正在播放本機音檔「${DISC_MUSIC_CONFIG.localFile}」；再次點選光碟可暫停播放。`;
+            }
+          } else {
+            pill.className =
+              "absolute -bottom-2 left-1/2 -translate-x-1/2 whitespace-nowrap px-3.5 py-1 rounded-full bg-white/95 text-lilac-900 text-[11px] font-extrabold shadow-md border border-lilac-200 flex items-center gap-1";
+            statusIcon.textContent = "💿";
+            statusText.textContent = "點選光碟播放音樂";
+            if (badgeEl) badgeEl.textContent = "待命 / 已暫停";
+            if (descEl) {
+              descEl.textContent = `點選上方光碟即可播放／暫停；若無法讀取則自動改播內建旋律。`;
+            }
+          }
+        }
+      }
+
+      function toggleYtMusic() {
+        const audio = document.getElementById("disc-audio-player");
+        if (!isYtPlaying) {
+          isYtPlaying = true;
+          stopFallbackMelody();
+
+          if (audio) {
+            const encodedSrc = encodeURI(DISC_MUSIC_CONFIG.localFile);
+            if (!audio.getAttribute("src")) {
+              audio.setAttribute("src", encodedSrc);
+              audio.addEventListener(
+                "error",
+                () => {
+                  if (isYtPlaying && !isFallbackSynth) {
+                    startFallbackMelody();
+                    updateDiscYtUI();
+                  }
+                },
+                { once: true },
+              );
+              audio.addEventListener("ended", () => {
+                if (!isFallbackSynth) {
+                  isYtPlaying = false;
+                  updateDiscYtUI();
+                }
+              });
+            }
+
+            const playPromise = audio.play();
+            if (playPromise && typeof playPromise.then === "function") {
+              playPromise
+                .then(() => {
+                  updateDiscYtUI();
+                })
+                .catch(() => {
+                  startFallbackMelody();
+                  updateDiscYtUI();
+                });
+            } else {
+              startFallbackMelody();
+              updateDiscYtUI();
+            }
+          } else {
+            startFallbackMelody();
+          }
+          updateDiscYtUI();
+        } else {
+          isYtPlaying = false;
+          if (audio) audio.pause();
+          stopFallbackMelody();
+          updateDiscYtUI();
+        }
+      }
+
+      // =========================================================================
+      // Initialization
+      // =========================================================================
+      updateDiscYtUI();
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeAlbumModal();
+      });
+
+      const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener("click", () => {
+          mobileMenu.classList.toggle("hidden");
+        });
+        document.querySelectorAll(".mobile-nav-link").forEach((link) => {
+          link.addEventListener("click", () => {
+            mobileMenu.classList.add("hidden");
+          });
+        });
+      }
+
+      renderTimeline();
+      renderAlbums("all");
+      renderFilmography("all");
+      renderPoll();
+      startTriviaGame();
+      initMemoryGame(true);
+    </script>
   </body>
 </html>
